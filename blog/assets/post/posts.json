@@ -1,0 +1,158 @@
+[
+  {
+    "id": "001",
+    "title": "React app development",
+    "slug": "React_app_001",
+    "subtitle": "A practical guide to building fast, modular user interfaces with React and Vite",
+    "author": "Shiva Raj Paudel",
+    "date": "March 20, 2025",
+    "category": "React",
+    "readTime": "5 min read",
+    "top_image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=1000&q=80",
+    "second_image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1000&q=80",
+    "second_image_caption": "Building clean and modular UI components in React",
+    "excerpt": "A beginner-friendly guide to building modern, fast, and scalable React applications from scratch.",
+    "tags": ["React", "JavaScript", "Frontend", "Web Development"],
+    "content": [
+      {
+        "type": "paragraph-1",
+        "text": "React is one of the most popular JavaScript libraries for building modern user interfaces. By using a component-based approach, it enables developers to build complex, interactive web applications using modular, reusable building blocks."
+      },
+      {
+        "type": "h2",
+        "text": "Why choose React for modern web development?"
+      },
+      {
+        "type": "paragraph-2",
+        "text": "With React's declarative syntax and virtual DOM, the browser only updates what has actually changed on screen. This results in blazing fast page updates and smooth, seamless user interactions across all devices."
+      },
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1000&q=80",
+        "caption": "Developing components with clean JSX syntax and reactive state."
+      },
+      {
+        "type": "h3",
+        "text": "Quick Project Setup with Vite"
+      },
+      {
+        "type": "paragraph-3",
+        "text": "Getting a new project off the ground used to require heavy configuration. Today, Vite allows you to initialize a modern React and TypeScript application in just a few seconds with instant hot reloading."
+      },
+      {
+        "type": "code",
+        "language": "bash",
+        "code": "npm create vite@latest my-app -- --template react-ts\ncd my-app\nnpm install\nnpm run dev"
+      },
+      {
+        "type": "h3",
+        "text": "Working with State and Lifecycle"
+      },
+      {
+        "type": "paragraph-4",
+        "text": "React Hooks like useState and useEffect make managing local state and side effects straightforward. You can encapsulate behavior into custom hooks that can be easily shared across your entire application."
+      },
+      {
+        "type": "paragraph-5",
+        "text": "As your project grows, combining modular components, clean state management, and responsive layouts will ensure your codebase remains maintainable for years to come."
+      }
+    ]
+  },
+  {
+    "id": "002",
+    "title": "Mastering CSS Grid Layouts",
+    "slug": "Mastering_CSS_002",
+    "subtitle": "Build responsive magazine-style layouts without writing dozens of media queries",
+    "author": "Shiva Raj Paudel",
+    "date": "March 10, 2025",
+    "category": "CSS",
+    "readTime": "6 min read",
+    "top_image": "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?w=1000&q=80",
+    "second_image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1000&q=80",
+    "second_image_caption": "CSS Grid layout tracks and alignment systems",
+    "excerpt": "CSS Grid is the ultimate 2-dimensional layout system. Learn how to craft responsive layouts effortlessly.",
+    "tags": ["CSS", "Grid", "Web Design", "Responsive"],
+    "content": [
+      {
+        "type": "paragraph-1",
+        "text": "CSS Grid has fundamentally changed how we approach web layouts. While Flexbox is ideal for single-axis alignment, Grid gives you full control over both rows and columns simultaneously."
+      },
+      {
+        "type": "h2",
+        "text": "Grid Containers and Template Columns"
+      },
+      {
+        "type": "paragraph-2",
+        "text": "With properties like grid-template-columns and repeat(auto-fit, minmax(280px, 1fr)), you can create layouts that automatically adapt to any screen size without writing media queries for every device."
+      },
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1000&q=80",
+        "caption": "Precision control over grid tracks, gaps, and responsive placement."
+      },
+      {
+        "type": "h3",
+        "text": "A Responsive Grid in Three Lines"
+      },
+      {
+        "type": "paragraph-3",
+        "text": "Here is how you can set up a responsive bento or card grid that reflows automatically across mobile, tablet, and desktop viewports:"
+      },
+      {
+        "type": "code",
+        "language": "css",
+        "code": ".cards-container {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));\n  gap: 24px;\n}"
+      },
+      {
+        "type": "paragraph-4",
+        "text": "Combine CSS Grid for major layout scaffolds with Flexbox inside individual cards for the cleanest, most flexible UI possible."
+      }
+    ]
+  },
+  {
+    "id": "003",
+    "title": "Full Stack Development with Node",
+    "slug": "Full_Stack_003",
+    "subtitle": "Architecting clean, reliable backend APIs and static servers with Express",
+    "author": "Shiva Raj Paudel",
+    "date": "February 28, 2025",
+    "category": "Backend",
+    "readTime": "7 min read",
+    "top_image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1000&q=80",
+    "second_image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1000&q=80",
+    "second_image_caption": "Handling custom slug routing and serving static assets in Express",
+    "excerpt": "Learn how to build lightweight, fast, and scalable backend services with Express and Node.js.",
+    "tags": ["NodeJS", "Express", "Backend", "FullStack"],
+    "content": [
+      {
+        "type": "paragraph-1",
+        "text": "Building full-stack web applications requires a dependable server that can serve static assets, handle dynamic routes, and protect client privacy. Express remains the gold standard for simplicity and speed in the Node.js ecosystem."
+      },
+      {
+        "type": "h2",
+        "text": "Structuring Server Middleware and Routes"
+      },
+      {
+        "type": "paragraph-2",
+        "text": "Express makes it simple to handle custom URL slugs, security headers, and static file delivery. By layering lightweight middleware, you maintain full control over every HTTP request and response cycle."
+      },
+      {
+        "type": "image",
+        "src": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1000&q=80",
+        "caption": "Handling dynamic routes and serving high-performance web pages."
+      },
+      {
+        "type": "h3",
+        "text": "Handling Custom Slugs"
+      },
+      {
+        "type": "paragraph-3",
+        "text": "By writing clean parameter-based routes, you can map user-friendly URLs like /React_app_001 directly to your blog reader template without needing complex database queries."
+      },
+      {
+        "type": "paragraph-4",
+        "text": "This simplicity gives you the freedom to write blog posts in clean JSON files, commit them to your repository, and publish updates immediately."
+      }
+    ]
+  }
+]
